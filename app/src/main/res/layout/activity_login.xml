@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
@@ -19,29 +20,39 @@
             android:src="@drawable/logo_freeidea"
             android:adjustViewBounds="true"
             android:layout_marginBottom="48dp"
-            android:contentDescription="Free Idea" />
+            android:contentDescription="Free Idea"/>
 
         <EditText
             android:id="@+id/etId"
             android:layout_width="match_parent"
             android:layout_height="52dp"
             android:hint="아이디"
-            android:paddingStart="16dp"
-            android:paddingEnd="16dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
             android:inputType="text"
-            android:background="@drawable/input_border"
-            android:layout_marginBottom="12dp" />
+            android:background="@drawable/input_underline"
+            android:layout_marginBottom="8dp"/>
 
         <EditText
             android:id="@+id/etPassword"
             android:layout_width="match_parent"
             android:layout_height="52dp"
             android:hint="비밀번호"
-            android:paddingStart="16dp"
-            android:paddingEnd="16dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
             android:inputType="textPassword"
-            android:background="@drawable/input_border"
-            android:layout_marginBottom="24dp" />
+            android:background="@drawable/input_underline"
+            android:layout_marginBottom="4dp"/>
+
+        <CheckBox
+            android:id="@+id/cbSaveId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="아이디 저장"
+            android:textSize="13sp"
+            android:textColor="#555555"
+            android:buttonTint="#1896D3"
+            android:layout_marginBottom="24dp"/>
 
         <Button
             android:id="@+id/btnAdminLogin"
@@ -50,17 +61,19 @@
             android:text="관리자 로그인"
             android:textColor="#FFFFFF"
             android:textSize="16sp"
-            android:backgroundTint="#1896D4"
-            android:layout_marginBottom="12dp" />
+            android:backgroundTint="#1896D3"
+            android:layout_marginBottom="12dp"
+            app:cornerRadius="26dp"/>
 
         <Button
             android:id="@+id/btnUserLogin"
             android:layout_width="match_parent"
             android:layout_height="52dp"
             android:text="일반 사용자"
-            android:textColor="#1896D4"
+            android:textColor="#1896D3"
             android:textSize="16sp"
-            android:backgroundTint="#E8F4FB" />
+            android:backgroundTint="#E7F4FC"
+            app:cornerRadius="26dp"/>
 
     </LinearLayout>
 

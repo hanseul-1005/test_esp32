@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/configRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -12,78 +13,97 @@
         android:orientation="vertical"
         android:paddingLeft="16dp"
         android:paddingRight="16dp"
-        android:paddingTop="10dp"
-        android:paddingBottom="10dp">
+        android:paddingTop="12dp"
+        android:paddingBottom="16dp">
 
         <!-- SSID -->
-        <TextView
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="SSID"
-            android:textSize="13sp"
-            android:textColor="#333333"
-            android:paddingBottom="2dp"/>
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="4dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SSID"
+                android:textSize="13sp"
+                android:textColor="#333333"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" *"
+                android:textSize="13sp"
+                android:textColor="#E53935"/>
+        </LinearLayout>
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
-            android:gravity="center_vertical">
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
 
             <EditText
                 android:id="@+id/etSsid"
                 android:layout_width="0dp"
-                android:layout_height="42dp"
+                android:layout_height="46dp"
                 android:layout_weight="1"
                 android:inputType="text"
-                android:background="@drawable/input_border"
-                android:paddingLeft="10dp"
-                android:paddingRight="10dp"/>
+                android:background="@drawable/input_filled"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"/>
 
             <Button
                 android:id="@+id/btnSelectSsid"
                 android:layout_width="wrap_content"
-                android:layout_height="42dp"
+                android:layout_height="46dp"
                 android:layout_marginStart="8dp"
                 android:text="목록"
-                android:textSize="13sp"/>
+                android:textSize="13sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#1896D3"
+                app:cornerRadius="8dp"/>
 
         </LinearLayout>
 
         <!-- Password -->
-        <TextView
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Password"
-            android:textSize="13sp"
-            android:textColor="#333333"
-            android:paddingTop="8dp"
-            android:paddingBottom="2dp"/>
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="4dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Password"
+                android:textSize="13sp"
+                android:textColor="#333333"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" *"
+                android:textSize="13sp"
+                android:textColor="#E53935"/>
+        </LinearLayout>
 
         <EditText
             android:id="@+id/etPassword"
             android:layout_width="match_parent"
-            android:layout_height="42dp"
+            android:layout_height="46dp"
             android:inputType="textPassword"
-            android:background="@drawable/input_border"
-            android:paddingLeft="10dp"
-            android:paddingRight="10dp"/>
-
-        <CheckBox
-            android:id="@+id/cbShowPassword"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="2dp"
-            android:text="Show Password"
-            android:textSize="13sp"/>
+            android:background="@drawable/input_filled"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:layout_marginBottom="12dp"/>
 
         <!-- 구분선 -->
         <View
             android:layout_width="match_parent"
             android:layout_height="1dp"
-            android:layout_marginTop="8dp"
-            android:layout_marginBottom="6dp"
-            android:background="#DDDDDD"/>
+            android:layout_marginBottom="12dp"
+            android:background="#EEEEEE"/>
 
         <!-- API Server IP -->
         <TextView
@@ -92,17 +112,18 @@
             android:text="API Server IP"
             android:textSize="13sp"
             android:textColor="#333333"
-            android:paddingBottom="2dp"/>
+            android:layout_marginBottom="4dp"/>
 
         <EditText
             android:id="@+id/etApiIp"
             android:layout_width="match_parent"
-            android:layout_height="42dp"
+            android:layout_height="46dp"
             android:inputType="textUri"
             android:text="api.osuller.com"
-            android:background="@drawable/input_border"
-            android:paddingLeft="10dp"
-            android:paddingRight="10dp"/>
+            android:background="@drawable/input_filled"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:layout_marginBottom="12dp"/>
 
         <!-- API Port -->
         <TextView
@@ -111,18 +132,18 @@
             android:text="API Port"
             android:textSize="13sp"
             android:textColor="#333333"
-            android:paddingTop="8dp"
-            android:paddingBottom="2dp"/>
+            android:layout_marginBottom="4dp"/>
 
         <EditText
             android:id="@+id/etApiPort"
             android:layout_width="match_parent"
-            android:layout_height="42dp"
+            android:layout_height="46dp"
             android:inputType="number"
             android:text="443"
-            android:background="@drawable/input_border"
-            android:paddingLeft="10dp"
-            android:paddingRight="10dp"/>
+            android:background="@drawable/input_filled"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:layout_marginBottom="12dp"/>
 
         <!-- API Path -->
         <TextView
@@ -131,26 +152,25 @@
             android:text="API Path"
             android:textSize="13sp"
             android:textColor="#333333"
-            android:paddingTop="8dp"
-            android:paddingBottom="2dp"/>
+            android:layout_marginBottom="4dp"/>
 
         <EditText
             android:id="@+id/etApiPath"
             android:layout_width="match_parent"
-            android:layout_height="42dp"
+            android:layout_height="46dp"
             android:inputType="text"
             android:text="/papi/v1/sensor"
-            android:background="@drawable/input_border"
-            android:paddingLeft="10dp"
-            android:paddingRight="10dp"/>
+            android:background="@drawable/input_filled"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:layout_marginBottom="12dp"/>
 
         <!-- 구분선 -->
         <View
             android:layout_width="match_parent"
             android:layout_height="1dp"
-            android:layout_marginTop="8dp"
-            android:layout_marginBottom="6dp"
-            android:background="#DDDDDD"/>
+            android:layout_marginBottom="12dp"
+            android:background="#EEEEEE"/>
 
         <!-- Device Code -->
         <TextView
@@ -159,17 +179,18 @@
             android:text="Device Code"
             android:textSize="13sp"
             android:textColor="#333333"
-            android:paddingBottom="2dp"/>
+            android:layout_marginBottom="4dp"/>
 
         <EditText
             android:id="@+id/etDeviceCode"
             android:layout_width="match_parent"
-            android:layout_height="42dp"
+            android:layout_height="46dp"
             android:inputType="text"
             android:text="FREEIDEA0101"
-            android:background="@drawable/input_border"
-            android:paddingLeft="10dp"
-            android:paddingRight="10dp"/>
+            android:background="@drawable/input_filled"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:layout_marginBottom="12dp"/>
 
         <!-- Product Code -->
         <TextView
@@ -178,39 +199,39 @@
             android:text="Product Code"
             android:textSize="13sp"
             android:textColor="#333333"
-            android:paddingTop="8dp"
-            android:paddingBottom="2dp"/>
+            android:layout_marginBottom="4dp"/>
 
         <EditText
             android:id="@+id/etProductCode"
             android:layout_width="match_parent"
-            android:layout_height="42dp"
+            android:layout_height="46dp"
             android:inputType="text"
             android:text="FREEIDEA0101"
-            android:background="@drawable/input_border"
-            android:paddingLeft="10dp"
-            android:paddingRight="10dp"/>
+            android:background="@drawable/input_filled"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:layout_marginBottom="12dp"/>
 
         <!-- 상태 메시지 -->
         <TextView
             android:id="@+id/tvConfigStatus"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
+            android:layout_marginBottom="8dp"
             android:textSize="12sp"
             android:textColor="#666666"
             android:gravity="center"/>
 
-        <!-- Save 버튼 -->
+        <!-- 저장 버튼 -->
         <Button
             android:id="@+id/btnSave"
             android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:layout_marginTop="8dp"
-            android:text="Save"
+            android:layout_height="52dp"
+            android:text="저장"
             android:textSize="16sp"
-            android:backgroundTint="#2196F3"
-            android:textColor="#FFFFFF"/>
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1896D3"
+            app:cornerRadius="26dp"/>
 
     </LinearLayout>
 </androidx.core.widget.NestedScrollView>
