@@ -246,16 +246,16 @@ public class MainActivity extends AppCompatActivity {
                 runOnUiThread(() -> {
                     tvStatus.setText("연결됨 — 설정 화면 열기...");
 
-                    // SmartScale-Setup 제외한 SSID 목록 전달
-                    ArrayList<String> ssidList = new ArrayList<>();
+                    // SmartScale-Setup 제외한 ScanResult 목록 전달
+                    ArrayList<ScanResult> wifiList = new ArrayList<>();
                     for (ScanResult r : scanResults) {
                         if (!SMART_SCALE_SSID.equals(r.SSID)) {
-                            ssidList.add(r.SSID);
+                            wifiList.add(r);
                         }
                     }
 
                     Intent intent = new Intent(MainActivity.this, ConfigActivity.class);
-                    intent.putStringArrayListExtra(ConfigActivity.EXTRA_SSID_LIST, ssidList);
+                    intent.putParcelableArrayListExtra(ConfigActivity.EXTRA_SCAN_RESULTS, wifiList);
                     intent.putExtra(ConfigActivity.EXTRA_NETWORK, network);
                     startActivity(intent);
                 });
