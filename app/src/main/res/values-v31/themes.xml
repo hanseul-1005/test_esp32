@@ -1,6 +1,6 @@
 <resources>
     <style name="Theme.TestEsp32.Splash" parent="Theme.TestEsp32">
-        <item name="android:windowSplashScreenBackground">#FFFFFF</item>
+        <item name="android:windowSplashScreenBackground">#E7F4FC</item>
         <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
         <item name="android:windowSplashScreenBrandingImage">@drawable/logo_freeidea</item>
     </style>
