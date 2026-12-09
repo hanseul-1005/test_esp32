@@ -63,7 +63,7 @@
                 android:textSize="13sp"
                 android:textColor="#FFFFFF"
                 android:backgroundTint="#1896D3"
-                app:cornerRadius="8dp"/>
+                app:cornerRadius="23dp"/>
 
         </LinearLayout>
 
