@@ -6,4 +6,9 @@
     </style>
 
     <style name="Theme.TestEsp32" parent="Base.Theme.TestEsp32" />
+
+    <style name="Theme.TestEsp32.Splash" parent="Theme.TestEsp32">
+        <item name="android:windowSplashScreenBackground">#FFFFFF</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+    </style>
 </resources>
